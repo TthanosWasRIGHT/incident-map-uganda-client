@@ -28,8 +28,8 @@ const Map = () => {
     map.current = new mapboxgl.Map({
       container: mapContainer.current,
       style: 'mapbox://styles/mapbox/light-v10',
-      center: [36.8219, -1.2921],
-      zoom: 6,
+      center: [32.2903, 0.3476],
+      zoom: 6.5,
     });
 
     map.current.on('load', () => {
@@ -127,7 +127,7 @@ const Map = () => {
             .setLngLat(coords)
             .setHTML(`
               <div style="background-color: rgba(0,0,0,0.85); padding: 14px 16px; border-radius: 10px; color: white; font-family: sans-serif; max-width: 250px;">
-                <strong>COUNTY:</strong> ${props.county}<br/>
+                <strong>DISTRICT:</strong> ${props.county}<br/>
                 <strong>TIME:</strong> ${props.time}<br/>
                 <strong>INCIDENT:</strong> ${props.title}
               </div>
